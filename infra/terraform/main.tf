@@ -2,10 +2,10 @@ terraform {
   required_version = ">= 1.5.0"
 
   backend "s3" {
-    bucket         = "devops-capproject-sid112-tf-state"
+    bucket         = "s3-bucket-yashcapstone-122384"
     key            = "global/devops-accelerator/terraform.tfstate"
     region         = "us-east-1"
-    dynamodb_table = "devops-capproject-sid113-tf-locker"
+    dynamodb_table = "dynamodbtable-12393"
     encrypt        = true
   }
 }
